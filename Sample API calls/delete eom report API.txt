@@ -1,0 +1,27 @@
+Delete EOM Report Data
+
+ This API accepts API key of that location, Session ID generated from calling handshake API(Session Generation API Summary)
+MonthRcrd_YearMonth = 2019-10  -- year followed by the month digits with a hyphen – <year-month> no spaces preceding or succeeding. 
+
+-	Request URL:
+-	URL:
+	-	https://www.minibarsmartsnax.com:8084/POS/DltEOMData
+-	Request Type:
+	-	POST
+
+-	Request Body:
+-	Authentication:
+
+	{"APIKey": "1212dhId04A980A2-3",
+
+	"SessionId":"eed4d6f175734717",
+
+	"MonthRcrd_YearMonth":"2019-10"}
+
+Response
+-	Success
+	-	Deleted Successfully
+-	Failed
+	-	Failure Message
+		-	API Key or MonthRecID is incorrect or No records exist for this API Key or MonthRecId
+
